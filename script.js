@@ -164,12 +164,18 @@ const charGroups = [
     {
         title: "MAIN CHARACTER",
         desc: "남자 주인공 캐릭터의 컨셉 아트입니다.",
-        images: ["images/Character/01.png"] 
+        images: [
+            "images/Character/01.png",
+            "images/Character/04.jpg"
+        ] 
     },
     {
         title: "SUB CHARACTER",
         desc: "여자 주인공 캐릭터의 컨셉 아트입니다.",
-        images: ["images/Character/02.png"] 
+        images: [
+            "images/Character/02.png",
+            "images/Character/05.jpg"
+        ]
     },
     {
         title: "MONSTER A",
