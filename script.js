@@ -7,16 +7,6 @@ function scrollToSection(id) {
     }
 }
 
-/* 2. 메인 슬라이더 (Still Cut) */
-let mainIdx = 0;
-function moveSlide(n) {
-    const slider = document.getElementById('slider');
-    if (!slider) return;
-    const imgs = slider.querySelectorAll('img');
-    mainIdx = (mainIdx + n + imgs.length) % imgs.length;
-    slider.style.transform = `translateX(-${mainIdx * 100}%)`;
-}
-
 /* 3. 개별 카드 슬라이더 (Character Arts 등) */
 const cardSlideStates = {};
 function moveCardSlide(sliderId, n) {
@@ -163,24 +153,35 @@ window.onload = initStoryboard;
 const charGroups = [
     {
         title: "MAIN CHARACTER",
-        desc: "남자 주인공 캐릭터의 컨셉 아트입니다.",
+        desc: "Male Protagonist Concept Art",
         images: [
-            "images/Character/01.png",
-            "images/Character/04.jpg"
+            "images/Character/05.jpg",
+            "images/Character/01.jpg",
+            "images/Character/02.jpg"
         ] 
     },
     {
         title: "SUB CHARACTER",
-        desc: "여자 주인공 캐릭터의 컨셉 아트입니다.",
+        desc: "Female Protagonist Concept Art",
         images: [
-            "images/Character/02.png",
-            "images/Character/05.jpg"
+            "images/Character/06.jpg",
+            "images/Character/03.jpg",
+            "images/Character/02.png"
         ]
     },
     {
-        title: "MONSTER A",
-        desc: "조연 캐릭터의 컨셉 아트입니다.",
-        images: ["images/Character/03.jpg"]
+        title: "MONSTER",
+        desc: "Supporting Character Concept Art",
+        images: [
+            "images/Character/07.jpg",
+            "images/Character/08.jpg",
+            "images/Character/09.jpg",
+            "images/Character/10.jpg",
+            "images/Character/11.jpg",
+            "images/Character/12.jpg",
+            "images/Character/13.jpg"
+
+        ]
     }
 ];
 
