@@ -51,16 +51,19 @@
         <section id="movie" class="center-section">
             <h2 class="section-title">Movie</h2>
             <div class="video-container">
-                <video controls poster="./images/poster.png">
-                    <source src="video/video.mp4" type="video/mp4">
-                </video>
+                <div class="video-container" id="video-container">
+    <img src="./images/poster.png" alt="Video poster" id="video-poster">
+    <button class="play-button" onclick="playVideo()">
+        ▶
+    </button>
+</div>
             </div>
         </section>
 
         <section id="gallery" class="center-section">
             <h2 class="section-title">Gallery</h2>
             <div class="gallery-grid">
-                <img src="images/Gallery/01.jpg" class="zoomable">
+                <img src="images/Gallery/01.png" class="zoomable">
                 <img src="images/Gallery/02.png" class="zoomable">
                 <img src="images/Gallery/03.png" class="zoomable">
                 <img src="images/Gallery/04.png" class="zoomable">
@@ -132,31 +135,31 @@
             <h2 class="section-title">Background Arts</h2>
             <div class="bg-push-stack-container" id="bg-container">
                 <div class="bg-stack-card" onclick="toggleExpandCard(this)">
-                    <div class="card-thumb-part"><img src="images/Background/03.jpg"></div>
+                    <div class="card-thumb-part"><img src="images/Background/Train_Main.jpg"></div>
                     <div class="card-expanded-part">
-                        <img src="images/Background/02.jpg" class="zoomable">
-                        <img src="images/Background/06.jpg" class="zoomable">
+                        <img src="images/Background/Train_Sub01.jpg" class="zoomable">
+                        <img src="images/Background/Train_Sub02.png" class="zoomable">
                     </div>
                 </div>
                 <div class="bg-stack-card" onclick="toggleExpandCard(this)">
-                    <div class="card-thumb-part"><img src="images/Background/01.png"></div>
+                    <div class="card-thumb-part"><img src="images/Background/House_Main.jpg"></div>
                     <div class="card-expanded-part">
-                        <img src="images/Background/11.png" class="zoomable">
-                        <img src="images/Background/08.png" class="zoomable">
+                        <img src="images/Background/House_Sub01.png" class="zoomable">
+                        <img src="images/Background/House_Sub02.png" class="zoomable">
                     </div>
                 </div>
                 <div class="bg-stack-card" onclick="toggleExpandCard(this)">
-                    <div class="card-thumb-part"><img src="images/Background/05.png"></div>
+                    <div class="card-thumb-part"><img src="images/Background/Which_Main.jpg"></div>
                     <div class="card-expanded-part">
-                        <img src="images/Background/07.png" class="zoomable">
-                        <img src="images/Background/04.png" class="zoomable">
+                        <img src="images/Background/Which_Sub01.png" class="zoomable">
+                        <img src="images/Background/Which_Sub02.png" class="zoomable">
                     </div>
                 </div>
                 <div class="bg-stack-card" onclick="toggleExpandCard(this)">
-                    <div class="card-thumb-part"><img src="images/Background/06.png"></div>
+                    <div class="card-thumb-part"><img src="images/Background/sungdang_Main.jpg"></div>
                     <div class="card-expanded-part">
-                        <img src="images/Background/10.png" class="zoomable">
-                        <img src="images/Background/12.png" class="zoomable">
+                        <img src="images/Background/sungdang_Sub01.png" class="zoomable">
+                        <img src="images/Background/sungdang_Sub02.png" class="zoomable">
                     </div>
                 </div>
             </div>

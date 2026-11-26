@@ -231,3 +231,15 @@ window.addEventListener('load', () => {
     if(first) updateCharGroup(0, first);
 });
 
+function playVideo() {
+    const container = document.getElementById("video-container");
+
+    container.innerHTML = `
+        <iframe
+            src="https://www.youtube.com/embed/O19Ays0E09I?autoplay=1"
+            title="Portfolio Video"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+    `;
+}

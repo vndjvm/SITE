@@ -431,3 +431,24 @@ img { max-width: 100%; height: auto; display: block; }
     .prev-m { left: 10px; }
     .next-m { right: 10px; }
 }
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container img,
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+}
